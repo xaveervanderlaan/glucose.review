@@ -1,4 +1,6 @@
 [
+{"type":"weekly","date":null,"week":"2026-W52","path":"reports/weekly/2026/2026-W52.md","tir":88.1,"llm_ok":false},
+{"type":"daily","date":"2026-12-27","week":null,"path":"reports/daily/2026/2026-12-27.md","tir":75.6,"llm_ok":false},
 {"type":"daily","date":"2026-12-26","week":null,"path":"reports/daily/2026/2026-12-26.md","tir":94.2,"llm_ok":true},
 {"type":"daily","date":"2026-12-25","week":null,"path":"reports/daily/2026/2026-12-25.md","tir":84.5,"llm_ok":true},
 {"type":"daily","date":"2026-12-24","week":null,"path":"reports/daily/2026/2026-12-24.md","tir":89.0,"llm_ok":true},
