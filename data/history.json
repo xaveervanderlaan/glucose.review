@@ -136,5 +136,6 @@
 {"date":"2026-12-28","coverage":99.2,"mean":7.9,"sd":1.7,"cv":21.0,"gmi":6.7,"gri":9.8,"very_low":0.0,"low":0.0,"in_range":87.8,"tight":53.7,"high":12.2,"very_high":0.0,"tdd":35.22,"carbs_g":193.0,"smb_u":7.25,"hypos_l1":0,"hypos_l2":0},
 {"date":"2026-12-29","coverage":92.3,"mean":8.0,"sd":1.9,"cv":23.1,"gmi":6.8,"gri":16.0,"very_low":0.0,"low":0.0,"in_range":80.0,"tight":48.4,"high":20.0,"very_high":0.0,"tdd":35.52,"carbs_g":189.0,"smb_u":7.75,"hypos_l1":0,"hypos_l2":0},
 {"date":"2026-12-30","coverage":100.0,"mean":9.0,"sd":1.9,"cv":21.6,"gmi":7.2,"gri":22.5,"very_low":0.0,"low":0.0,"in_range":71.9,"tight":27.9,"high":28.1,"very_high":0.0,"tdd":38.19,"carbs_g":160.0,"smb_u":8.1,"hypos_l1":0,"hypos_l2":0},
-{"date":"2026-12-31","coverage":98.3,"mean":8.1,"sd":1.8,"cv":22.6,"gmi":6.8,"gri":11.9,"very_low":0.0,"low":0.0,"in_range":85.2,"tight":49.9,"high":14.8,"very_high":0.0,"tdd":37.14,"carbs_g":182.0,"smb_u":9.8,"hypos_l1":0,"hypos_l2":0}
+{"date":"2026-12-31","coverage":98.3,"mean":8.1,"sd":1.8,"cv":22.6,"gmi":6.8,"gri":11.9,"very_low":0.0,"low":0.0,"in_range":85.2,"tight":49.9,"high":14.8,"very_high":0.0,"tdd":37.14,"carbs_g":182.0,"smb_u":9.8,"hypos_l1":0,"hypos_l2":0},
+{"date":"2027-01-01","coverage":97.6,"mean":8.5,"sd":1.6,"cv":18.7,"gmi":7.0,"gri":16.9,"very_low":0.0,"low":0.0,"in_range":78.9,"tight":37.7,"high":21.1,"very_high":0.0,"tdd":33.35,"carbs_g":150.0,"smb_u":10.5,"hypos_l1":0,"hypos_l2":0}
 ]
